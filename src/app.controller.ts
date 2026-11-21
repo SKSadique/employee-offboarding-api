@@ -6,7 +6,7 @@ export class AppController {
   constructor(private readonly appService: AppService) {}
 
   @Get('/health')
-  getHello(): {status: string; service: string} {
+  getHello(): { status: string; service: string; version: string } {
     return this.appService.getHello();
   }
 }

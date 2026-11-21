@@ -19,6 +19,7 @@ describe('AppController', () => {
       expect(appController.getHello()).toEqual({
         status: 'ok',
         service: 'employee-offboarding-api',
+        version: 'v2',
       });
     });
   });
